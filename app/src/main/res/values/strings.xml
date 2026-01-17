@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Meal Explorer</string>
+    <string name="meal_list_title">Quick Meal Ideas</string>
+    <string name="meal_list_empty">No meals found. Try again later.</string>
+    <string name="meal_search_hint">Search meals</string>
+    <string name="meal_search_button">Search</string>
+    <string name="meal_image_content">Meal photo</string>
+    <string name="meal_error_message">Something went wrong. Please try again.</string>
+    <string name="meal_instructions_fallback">No instructions available.</string>
+</resources>
